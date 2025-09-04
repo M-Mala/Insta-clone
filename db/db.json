@@ -1,0 +1,199 @@
+{
+  "posts": [
+    {
+      "id": "1",
+      "user": {
+        "id": 1,
+        "username": "johnDoe",
+        "profile_pic": "./db/assets/user1.jpg"
+      },
+      "image": "./db/assets/picture1.jpg",
+      "caption": "Beautiful sunset on the beach",
+      "likes": 100,
+      "comments": [
+        {
+          "user": "",
+          "comment": ""
+        }
+      ],
+      "timestamp": "2023-02-15T14:30:00.000Z"
+    },
+    {
+      "id": "2",
+      "user": {
+        "id": 2,
+        "username": "janeDoe",
+        "profile_pic": "./db/assets/user2.jpg"
+      },
+      "image": "./db/assets/picture2.jpg",
+      "caption": "Delicious food at a new restaurant",
+      "likes": 50,
+      "comments": [
+        {
+          "user": "",
+          "comment": ""
+        }
+      ],
+      "timestamp": "2023-02-16T12:00:00.000Z"
+    },
+    {
+      "id": "3",
+      "user": {
+        "id": 3,
+        "username": "travelWithMe",
+        "profile_pic": "./db/assets/user3.jpg"
+      },
+      "image": "./db/assets/picture3.jpg",
+      "caption": "Exploring new destinations",
+      "likes": 200,
+      "comments": [
+        {
+          "user": "",
+          "comment": ""
+        }
+      ],
+      "timestamp": "2023-02-17T10:00:00.000Z"
+    },
+    {
+      "id": "4",
+      "user": {
+        "id": 4,
+        "username": "Malar",
+        "profile_pic": "./db/assets/user4.jpg"
+      },
+      "image": "./db/assets/picture4.jpg",
+      "caption": "Sunrise over the mountains",
+      "likes": 150,
+      "comments": [
+        {
+          "user": "",
+          "comment": ""
+        }
+      ],
+      "timestamp": "2023-02-18T06:00:00.000Z"
+    },
+    {
+      "id": "5",
+      "user": {
+        "id": 5,
+        "username": "foodieLife",
+        "profile_pic": "./db/assets/user5.jpeg"
+      },
+      "image": "./db/assets/picture5.jpg",
+      "caption": "Tasty treats and desserts",
+      "likes": 80,
+      "comments": [
+        {
+          "user": "",
+          "comment": ""
+        }
+      ],
+      "timestamp": "2023-02-19T18:00:00.000Z"
+    }
+  ],
+  "profile": {
+    "id": 1,
+    "username": "Adam",
+    "profile_pic": "./db/assets/user1.jpg"
+  },
+  "suggestions": [
+    {
+      "id": "1",
+      "username": "johnDoe",
+      "profile_pic": "./db/assets/user1.jpg"
+    },
+    {
+      "id": "2",
+      "username": "janeDoe",
+      "profile_pic": "./db/assets/user2.jpg"
+    },
+    {
+      "id": "3",
+      "username": "travelWithMe",
+      "profile_pic": "./db/assets/user3.jpg"
+    },
+    {
+      "id": "4",
+      "username": "Malar",
+      "profile_pic": "./db/assets/user4.jpg"
+    },
+    {
+      "id": "5",
+      "username": "foodieLife",
+      "profile_pic": "./db/assets/user5.jpeg"
+    }
+  ],
+  "stories": [
+    {
+      "id": "1",
+      "user": {
+        "id": 1,
+        "username": "johnDoe",
+        "profile_pic": "/db/assets/user1.jpg"
+      },
+      "image": "/db/assets/story1.jpg",
+      "timestamp": "2023-02-15T14:30:00.000Z"
+    },
+    {
+      "id": "2",
+      "user": {
+        "id": 2,
+        "username": "janeDoe",
+        "profile_pic": "/db/assets/user2.jpg"
+      },
+      "image": "/db/assets/story2.jpg",
+      "timestamp": "2023-02-16T12:00:00.000Z"
+    },
+    {
+      "id": "3",
+      "user": {
+        "id": 3,
+        "username": "travelWithMe",
+        "profile_pic": "/db/assets/user3.jpg"
+      },
+      "image": "/db/assets/story3.jpg",
+      "timestamp": "2023-02-17T10:00:00.000Z"
+    },
+    {
+      "id": "4",
+      "user": {
+        "id": 4,
+        "username": "Malar",
+        "profile_pic": "/db/assets/user4.jpg"
+      },
+      "image": "/db/assets/story4.jpg",
+      "timestamp": "2023-02-18T06:00:00.000Z"
+    },
+    {
+      "id": "5",
+      "user": {
+        "id": 5,
+        "username": "foodieLife",
+        "profile_pic": "/db/assets/user5.jpeg"
+      },
+      "image": "/db/assets/story5.jpg",
+      "timestamp": "2023-02-19T18:00:00.000Z"
+    }
+  ],
+  "Followers": [
+    {
+      "id": "1",
+      "username": "johnDoe",
+      "profile_pic": "./db/assets/user1.jpg"
+    },
+    {
+      "id": "3",
+      "username": "travelWithMe",
+      "profile_pic": "/db/assets/user3.jpg"
+    },
+    {
+      "id": "5",
+      "username": "foodieLife",
+      "profile_pic": "/db/assets/user5.jpeg"
+    },
+    {
+      "id": "1",
+      "username": "johnDoe"
+    }
+  ]
+}
